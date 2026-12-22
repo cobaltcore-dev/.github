@@ -12,7 +12,7 @@ CobaltCore is a cloud-native IaaS platform combining Kubernetes-native orchestra
 
 - **Automated Lifecycle:** Compute, storage, networking, and AI hardware lifecycles are fully automated through IronCore Bare Metal Management and Kubernetes-native operators - from bare metal provisioning to day-2 operations.
 - **Gardener Extensions:** Gardener and GardenLinux extensions provide coordinated control-plane maintenance for the KVM hypervisor and storage fleet, ensuring reliable and non-disruptive updates at any scale.
-- **Greenhouse Integration:** Operational concerns are seamlessly integrated with the [Greenhouse Operations Platform](https://cloudoperators.github.io/greenhouse) and Heureka Security Posture Management, giving operators a unified view across the entire data center.
+- **Cloudoperators Integration:** Operational concerns are seamlessly integrated with the [Cloudoperators Operations Platform](https://cloudoperators.dev) and Heureka Security Posture Management, giving operators a unified view across the entire data center.
 
 ## CobaltCore and NeoNephos
 
@@ -24,7 +24,7 @@ Contributions are welcome. Check out our [contribution guidelines](https://githu
 
 ## Code of Conduct
 
-This project follows our [Code of Conduct](https://github.com/cobaltcore-dev/.github/blob/main/CODE_OF_CONDUCT.md).
+This project follows our [Code of Conduct](https://github.com/neonephos/.github/blob/main/CODE_OF_CONDUCT.md).
 
 ## [What is ApeiroRA?](https://apeirora.eu/)
 
